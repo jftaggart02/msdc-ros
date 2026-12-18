@@ -86,8 +86,8 @@ Install the workspace and create a virtual environment. Note, you must have SSH 
 ```
 mkdir -p msdc_ws/src
 cd msdc_ws/src
-git clone https://github.com/jftaggart02-usu/msdc-ros
-git clone https://github.com/jftaggart02-usu/msdc-core
+git clone https://github.com/jftaggart02/msdc-ros.git
+git clone https://github.com/jftaggart02/msdc-core.git
 git clone git@gitlab.com:utahstate/droge-robotics/general_research_code/rosmaster_r2_akm_driver.git
 cd ..
 make_venv
